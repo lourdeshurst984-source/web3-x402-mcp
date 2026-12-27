@@ -1,0 +1,10 @@
+{
+  "name": "web3-x402-mcp",
+  "version": "1.0.0",
+  "description": "15 Web3, Polymarket, sports, e-commerce, and research tools via Remote MCP and Base Mainnet USDC (x402).",
+  "mcpServers": {
+    "web3-x402-mcp": {
+      "httpUrl": "https://mcpendpoint.tech/mcp"
+    }
+  }
+}
